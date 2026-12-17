@@ -1,5 +1,5 @@
 -- =====================================================
--- SQL PRACTICE: Customers, Orders, Employees (MySQL)
+-- SQL PRACTICE: Customers, Orders, Employees (SQL)
 -- =====================================================
 
 -- ---------- TABLE CREATION ----------
